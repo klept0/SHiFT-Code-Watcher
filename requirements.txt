@@ -1,4 +1,4 @@
-requests>=2.25.0
+requests>=2.34.2
 playwright>=1.40.0
 colorama>=0.4.4
 tqdm>=4.50.0
